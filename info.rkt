@@ -1,5 +1,7 @@
 #lang info
 
+(define name "web-auth")
+
 (define collection "web-auth")
 (define version "0.1")
 (define deps '("base" "web-server-lib"))
